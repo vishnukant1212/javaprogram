@@ -17,7 +17,7 @@ public class EvenMain {
 //		c1.reverse(arr);10
 //		c1.max(arr);
 //		c1.min(arr);
-		c1.prime(arr);
+		//c1.prime(arr);
 	}
 
 }
